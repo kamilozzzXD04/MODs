@@ -84,7 +84,7 @@ public class EarthquakeDisaster extends AbstractDisaster {
                                 && intensity >= 7.0D
                                 && elapsedTicks % 32 == 0
                                 && random.nextFloat() < 0.25F) {
-                            living.hurt(level.damageSources().fallingStalactite(), (float) ((intensity - 6.0D) * 0.55D * strength));
+                            living.hurt(level.damageSources().generic(), (float) ((intensity - 6.0D) * 0.55D * strength));
                         }
                     }
                 }
